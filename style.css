@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap");
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Lexend Deca", sans-serif;
+}
+
+.lexend-deca {
+	font-family: "Lexend Deca", sans-serif;
+	font-optical-sizing: auto;
+}
+
+.container-div {
+	display: grid;
+	place-items: center;
+	min-height: 100dvh;
+}
+
+.center-div {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	max-width: 30rem;
+	/* gap: 20px; */
+}
+
+.center-div__card {
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.center-div__card__btn {
+	/* background-color: yellow; */
+	padding: 0.5rem 0.8rem;
+	border: none;
+	border-radius: 16px;
+	font-size: 0.5rem;
+	max-width: fit-content;
+}
+
+.center-div__card__img {
+	width: 2.4rem;
+}
+
+.btn1 {
+	color: hsl(31, 77%, 52%);
+}
+
+.btn2 {
+	color: hsl(184, 100%, 22%);
+}
+
+.btn3 {
+	color: hsl(179, 100%, 13%);
+}
+
+.center-div__card__title {
+	font-family: "Big Shoulders", sans-serif;
+	color: white;
+	font-size: 1.5rem;
+}
+
+.center-div__card__description {
+	font-size: 0.5rem;
+	font-weight: 300;
+	color: hsla(0, 0%, 100%, 0.75);
+	margin-bottom: 2rem;
+}
+
+.card-1 {
+	background-color: hsl(31, 77%, 52%);
+}
+
+.card-2 {
+	background-color: hsl(184, 100%, 22%);
+}
+
+.card-3 {
+	background-color: hsl(179, 100%, 13%);
+}
+
+@media (max-width: 450px) {
+	.center-div {
+		grid-template-columns: 1fr;
+	}
+	.center-div__card {
+		max-width: 12rem;
+	}
+}
